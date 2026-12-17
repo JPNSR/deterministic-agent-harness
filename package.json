@@ -1,0 +1,26 @@
+{
+  "name": "deterministic-agent-harness",
+  "version": "0.1.0",
+  "description": "Zero-dependency async blackboard & dual-side deterministic gate for multi-agent pipelines (with Write-Only postbox template).",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "harness-gate": "./bin/harness-gate.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/harness.test.mjs",
+    "verify": "node bin/harness-gate.mjs --verify-dir examples/blackboard",
+    "demo": "node bin/harness-gate.mjs --compact --inbox examples/blackboard/inbox --root examples/blackboard --dry-run"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "multi-agent",
+    "blackboard",
+    "deterministic-gate",
+    "agent-harness",
+    "write-only",
+    "hitl"
+  ]
+}
